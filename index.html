@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conexión Oracle Epik EAFIT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="login-body">
+  <header class="eafit-header">
+    <img src="servicios.eafit.edu.co/EA_LOGO_FLUID_V2_ESP_19807.svg" alt="Universidad EAFIT" class="eafit-logo-img" />
+  </header>
+
+  <main class="login-main">
+    <form class="login-card" id="loginForm">
+      <h1 class="login-title">¡Te damos la bienvenida a Epik!</h1>
+      <a href="#" class="lang-link">English</a>
+
+      <label for="user" class="field-label">Usuario</label>
+      <input type="text" id="user" name="user" value="amgernandr" autocomplete="off" />
+
+      <label for="pass" class="field-label">Contraseña</label>
+      <div class="pass-wrap">
+        <input type="password" id="pass" name="pass" value="passwordfake" />
+        <button type="button" class="eye-btn" id="toggleEye" aria-label="Mostrar contraseña">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#333" stroke-width="1.7">
+            <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </button>
+      </div>
+
+      <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+
+      <button type="submit" class="primary-btn">Ingresa a Epik</button>
+
+      <p class="signup-text">¿No tienes una cuenta? <a href="#" class="link-blue">Crea tu cuenta</a></p>
+    </form>
+  </main>
+
+  <footer class="eafit-footer">
+    <div class="footer-row">
+      <strong>Nuestras sedes</strong>
+      <span class="footer-info">
+        <strong>Línea nacional:</strong> 01 8000 515 900 &nbsp;|&nbsp;
+        <strong>WhatsApp:</strong> (57) 310 899 2908
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

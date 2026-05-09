@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Solid blue document body -->
+  <path d="M10 6 L52 6 L66 20 L66 66 A4 4 0 0 1 62 70 L10 70 A4 4 0 0 1 6 66 L6 10 A4 4 0 0 1 10 6 Z" fill="#3498DB"/>
+  <!-- Folded dark corner -->
+  <path d="M52 6 L52 20 L66 20 Z" fill="#1A2A57"/>
+  <!-- White lines on document -->
+  <line x1="14" y1="28" x2="46" y2="28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="14" y1="38" x2="46" y2="38" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="14" y1="48" x2="34" y2="48" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Avatar circle (red) bottom-right -->
+  <circle cx="60" cy="60" r="16" fill="white" stroke="#001B71" stroke-width="2.2"/>
+  <circle cx="60" cy="60" r="13" fill="#E74C3C"/>
+  <!-- Person silhouette inside circle (white) -->
+  <circle cx="60" cy="56" r="3.6" fill="white"/>
+  <path d="M51 68 c0 -4.5 4 -7.5 9 -7.5 s9 3 9 7.5 z" fill="white"/>
+  <circle cx="60" cy="60" r="13" fill="none" stroke="#001B71" stroke-width="0.5"/>
+</svg>

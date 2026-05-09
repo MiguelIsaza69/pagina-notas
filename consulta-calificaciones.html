@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registros Académicos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-body">
+  <header class="nav-header inner-header">
+    <a href="dashboard.html" class="back-pill">
+      <span class="back-circle">
+        <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">
+          <polygon fill="#2BACE2" points="11,2 4,8 11,14"/>
+        </svg>
+      </span>
+      Estudiante
+    </a>
+    <div class="nav-center"><span class="nav-title">Información académica</span></div>
+    <div class="nav-right">
+      <a href="dashboard.html" class="icon-btn" title="Inicio">
+        <img src="servicios.eafit.edu.co/PT_HEADER_HOME_ESP_1.svg" alt="Inicio" />
+      </a>
+      <button class="icon-btn" title="Acciones">
+        <img src="servicios.eafit.edu.co/PT_HEADER_ACTIONS_ESP_1.svg" alt="Acciones" />
+      </button>
+      <button class="icon-btn" title="Navegación">
+        <img src="servicios.eafit.edu.co/PT_HEADER_NAVBAR_ESP_1.svg" alt="Navegación" />
+      </button>
+    </div>
+  </header>
+
+  <div class="inner-layout">
+    <aside class="side-nav">
+      <a href="informacion-academica.html" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 3 h9 l5 5 v8.2"/>
+          <path d="M19 19.5 v1 a1 1 0 0 1 -1 1 H5 a1 1 0 0 1 -1 -1 V4 a1 1 0 0 1 1 -1"/>
+          <path d="M14 3 v5 h5"/>
+          <line x1="7" y1="12" x2="13" y2="12"/>
+          <line x1="7" y1="15" x2="11" y2="15"/>
+          <circle cx="17" cy="18" r="4" fill="white"/>
+          <path d="M17 16 v2.2 l1.6 1"/>
+        </svg></span>
+        Historial de Cursos
+      </a>
+      <a href="consulta-calificaciones.html" class="side-item active">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="12" cy="8" r="5"/>
+          <text x="12" y="11" text-anchor="middle" font-size="7" font-weight="700" stroke="none" fill="currentColor">?</text>
+          <polygon fill="currentColor" stroke="none" points="5,18 5.6,19.5 7.2,19.6 6,20.6 6.4,22.1 5,21.3 3.6,22.1 4,20.6 2.8,19.6 4.4,19.5"/>
+          <polygon fill="currentColor" stroke="none" points="12,18 12.6,19.5 14.2,19.6 13,20.6 13.4,22.1 12,21.3 10.6,22.1 11,20.6 9.8,19.6 11.4,19.5"/>
+          <polygon fill="none" stroke="currentColor" stroke-width="0.8" points="19,18 19.6,19.5 21.2,19.6 20,20.6 20.4,22.1 19,21.3 17.6,22.1 18,20.6 16.8,19.6 18.4,19.5"/>
+        </svg></span>
+        Consulta de Calificaciones
+      </a>
+      <a href="#" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="14" rx="1.5"/>
+          <circle cx="12" cy="9" r="2.5"/>
+          <path d="M7 15.5 c0 -2.6 2.3 -4.3 5 -4.3 s5 1.7 5 4.3"/>
+          <line x1="9" y1="20.5" x2="15" y2="20.5"/>
+          <circle cx="18" cy="15" r="3" fill="white"/>
+          <path d="M16.4 15 l1 1 l2 -2"/>
+        </svg></span>
+        Evaluación Docente
+      </a>
+      <a href="#" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="4" width="14" height="17" rx="1"/>
+          <rect x="9" y="2.5" width="6" height="3" rx="0.5"/>
+          <path d="M7.5 10 l1 1 l1.7 -1.8"/>
+          <line x1="12" y1="10" x2="16.5" y2="10"/>
+          <path d="M7.5 14 l1 1 l1.7 -1.8"/>
+          <line x1="12" y1="14" x2="16.5" y2="14"/>
+          <path d="M7.5 18 l1 1 l1.7 -1.8"/>
+          <line x1="12" y1="18" x2="16.5" y2="18"/>
+        </svg></span>
+        Lista de asistencia
+      </a>
+      <a href="#" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <line x1="3" y1="6" x2="13" y2="6"/>
+          <circle cx="17" cy="6" r="1.8" fill="currentColor" stroke="none"/>
+          <line x1="3" y1="12" x2="9" y2="12"/>
+          <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/>
+          <line x1="15" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="13" y2="18"/>
+          <circle cx="17" cy="18" r="1.8" fill="currentColor" stroke="none"/>
+        </svg></span>
+        Mis Actividades
+      </a>
+      <a href="#" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <rect x="3" y="5" width="18" height="16" rx="1.5"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+          <line x1="8" y1="3" x2="8" y2="7"/>
+          <line x1="16" y1="3" x2="16" y2="7"/>
+        </svg></span>
+        Calendario de Exámenes
+      </a>
+      <a href="#" class="side-item">
+        <span class="side-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="6" cy="6" r="1.6"/>
+          <circle cx="12" cy="6" r="1.6"/>
+          <circle cx="18" cy="6" r="1.6"/>
+          <circle cx="6" cy="12" r="2" fill="currentColor"/>
+          <circle cx="12" cy="12" r="2" fill="currentColor"/>
+          <circle cx="18" cy="12" r="1.6"/>
+          <circle cx="6" cy="18" r="1.6"/>
+          <circle cx="12" cy="18" r="1.6"/>
+          <circle cx="18" cy="18" r="1.6"/>
+        </svg></span>
+        Línea de énfasis
+      </a>
+      <button class="side-collapse" title="Colapsar">‖</button>
+    </aside>
+
+    <main class="inner-content semester-list">
+      <a href="calificaciones-semestre.html" class="semester-row" id="sem1">
+        <div class="semester-title">Semestre 2026-1(FormSinTitulo)</div>
+        <div class="semester-sub">Formación sin Titulación</div>
+      </a>
+      <a href="#" class="semester-row">
+        <div class="semester-title">Semestre 2025-2(FormSinTitulo)</div>
+        <div class="semester-sub">Formación sin Titulación</div>
+      </a>
+      <a href="#" class="semester-row">
+        <div class="semester-title">Segundo período académico 2025</div>
+        <div class="semester-sub">Idiomas</div>
+      </a>
+
+      <div class="loader-overlay" id="loader" hidden>
+        <div class="spinner"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

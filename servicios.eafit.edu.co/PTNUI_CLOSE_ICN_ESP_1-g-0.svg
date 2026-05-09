@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g xmlns="http://www.w3.org/2000/svg">
+	<circle fill="#C0392B" cx="8" cy="8" r="8"></circle>
+	<rect x="7.3" y="3" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -3.2532 8.1998)" fill="#FFFFFF" width="2" height="10"></rect>
+	<rect x="7.3" y="3" transform="matrix(-0.7071 -0.7071 0.7071 -0.7071 8.4445 19.5515)" fill="#FFFFFF" width="2" height="10"></rect>
+</g></svg>
